@@ -22,3 +22,11 @@ Everything runs offline from the one file.
 - `NOTES.md` — build notes and stage history
 
 Built with Muse.
+
+## Also in this repo: the Claude Code build
+
+`claude-build/` holds a second, independent version of the same game,
+built by Claude Code from the same original prompt (kept in
+`claude-build/PROMPT.md`). It is a top-down 2.5D take with three CPU
+difficulty levels, a choice of match length and end-of-match stats.
+Play it at https://danieltantari-lgtm.github.io/turbo-pitch/claude-build/
